@@ -109,7 +109,7 @@
     "@aws-cdk/lambda-layer-kubectl": "0.0.0",
     "@aws-cdk/lambda-layer-node-proxy-agent": "0.0.0",
     "constructs": "^10.0.0",
-    "yaml": "1.10.2"
+    "yaml": "2.8.2"
   },
   "bundledDependencies": [
     "yaml"
